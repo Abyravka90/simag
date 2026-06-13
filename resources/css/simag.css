@@ -1,0 +1,177 @@
+.simag-sidebar {
+  width: 280px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #00288e 0%, #001a6e 100%);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1030;
+  overflow-y: auto;
+}
+
+.simag-sidebar .nav-link {
+  color: rgba(255, 255, 255, 0.75);
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  border-left: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.simag-sidebar .nav-link:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.simag-sidebar .nav-link.active {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  border-left-color: #6bd8cb;
+}
+
+.simag-sidebar .nav-link i {
+  width: 20px;
+  margin-right: 0.75rem;
+  text-align: center;
+}
+
+.simag-sidebar .sidebar-heading {
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 1.5rem 1.25rem 0.5rem;
+  font-weight: 600;
+}
+
+.simag-sidebar .sidebar-brand {
+  padding: 1.25rem;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.simag-main {
+  margin-left: 280px;
+  min-height: 100vh;
+  background: #fbf8ff;
+}
+
+.simag-table thead th {
+  background: #f1f5f9;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  color: #444653;
+  padding: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.simag-table tbody td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+.simag-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.simag-table tbody tr:hover {
+  background: #f4f2fc;
+}
+
+.badge-soft-success {
+  background: rgba(0, 106, 97, 0.1);
+  color: #006a61;
+  font-weight: 600;
+}
+
+.badge-soft-danger {
+  background: rgba(186, 26, 26, 0.1);
+  color: #ba1a1a;
+  font-weight: 600;
+}
+
+.badge-soft-warning {
+  background: rgba(255, 193, 7, 0.12);
+  color: #856404;
+  font-weight: 600;
+}
+
+.badge-soft-info {
+  background: rgba(0, 106, 97, 0.08);
+  color: #005049;
+  font-weight: 600;
+}
+
+.badge-soft-secondary {
+  background: rgba(117, 118, 132, 0.1);
+  color: #444653;
+  font-weight: 600;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: none;
+  color: #444653;
+}
+
+.btn-ghost:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: #1a1b22;
+}
+
+.btn-outline-secondary {
+  border-color: #006a61;
+  color: #006a61;
+}
+
+.btn-outline-secondary:hover {
+  background: #006a61;
+  color: #ffffff;
+  border-color: #006a61;
+}
+
+.card {
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.card-header {
+  border-bottom: 1px solid #e2e8f0;
+  font-weight: 600;
+}
+
+.stat-card {
+  border-left: 4px solid #006a61;
+}
+
+.stat-card .stat-icon {
+  color: #006a61;
+  font-size: 1.5rem;
+}
+
+.form-control:focus {
+  border-color: #00288e;
+  box-shadow: 0 0 0 0.2rem rgba(0, 40, 142, 0.15);
+}
+
+.form-select:focus {
+  border-color: #00288e;
+  box-shadow: 0 0 0 0.2rem rgba(0, 40, 142, 0.15);
+}
+
+.pagination .page-link {
+  color: #00288e;
+  border-color: #e2e8f0;
+}
+
+.pagination .page-item.active .page-link {
+  background: #00288e;
+  border-color: #00288e;
+}
